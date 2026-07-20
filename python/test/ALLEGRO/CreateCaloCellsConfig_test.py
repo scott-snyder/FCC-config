@@ -239,7 +239,7 @@ class TestCreateCaloCellsConfig (unittest.TestCase):
         self.assertEqual (len(ca.svcs()), 2)
         self.assertEqual (len(ca.algs()), 1)
         alg = ca.algs()[0]
-        self.assertEqual (alg.getFullName(), 'CreatePositionedCaloCells/CreatePositionedECalBarrelCells')
+        self.assertEqual (alg.getFullName(), 'CreateCaloCells/CreatePositionedECalBarrelCells')
         self.assertEqual (alg.hits, 'ECalBarrelModuleThetaMerged')
         self.assertEqual (alg.cells, 'ECalBarrelModuleThetaMergedPositioned')
         self.assertEqual (alg.links, 'ECalBarrelModuleThetaMergedPositionedSimCaloHitLinks')
@@ -262,7 +262,7 @@ class TestCreateCaloCellsConfig (unittest.TestCase):
         self.assertEqual (len(ca.svcs()), 2)
         self.assertEqual (len(ca.algs()), 1)
         alg = ca.algs()[0]
-        self.assertEqual (alg.getFullName(), 'CreatePositionedCaloCells/ecalb_cells2')
+        self.assertEqual (alg.getFullName(), 'CreateCaloCells/ecalb_cells2')
         self.assertEqual (alg.hits, 'ecalb')
         self.assertEqual (alg.cells, 'ECalBarrelModuleThetaMergedPositioned2')
         self.assertEqual (alg.links, 'ECalBarrelModuleThetaMergedPositioned2SimCaloHitLinks')
@@ -274,7 +274,7 @@ class TestCreateCaloCellsConfig (unittest.TestCase):
         self.assertEqual (alg.calibTool.getFullName(), '')
         self.assertEqual (alg.positionsTool.getFullName(), 'CellPositionsECalBarrelModuleThetaSegTool/CellPositionsECalBarrelModuleThetaMerged')
         self.assertEqual (alg.positionsTool.readoutName, 'ECalBarrelModuleThetaMerged')
-        self.assertEqual (alg.crosstalkTool.getFullName(), 'ReadCaloCrosstalkMap/ReadCrosstalkMapECalBarrel')
+        self.assertEqual (alg.crosstalksTool.getFullName(), 'ReadCaloCrosstalkMap/ReadCrosstalkMapECalBarrel')
         self.assertEqual (alg.geometryTool.getFullName(), 'TubeLayerModuleThetaCaloTool/ECalBarrelGeometryTool')
         return
 
@@ -287,7 +287,7 @@ class TestCreateCaloCellsConfig (unittest.TestCase):
         self.assertEqual (len(ca.svcs()), 2)
         self.assertEqual (len(ca.algs()), 1)
         alg = ca.algs()[0]
-        self.assertEqual (alg.getFullName(), 'CreatePositionedCaloCells/CreatePositionedECalEndcapCells')
+        self.assertEqual (alg.getFullName(), 'CreateCaloCells/CreatePositionedECalEndcapCells')
         self.assertEqual (alg.hits, 'ECalEndcapTurbine')
         self.assertEqual (alg.cells, 'ECalEndcapTurbinePositioned')
         self.assertEqual (alg.links, 'ECalEndcapTurbinePositionedSimCaloHitLinks')
@@ -310,7 +310,7 @@ class TestCreateCaloCellsConfig (unittest.TestCase):
         self.assertEqual (len(ca.svcs()), 2)
         self.assertEqual (len(ca.algs()), 1)
         alg = ca.algs()[0]
-        self.assertEqual (alg.getFullName(), 'CreatePositionedCaloCells/ecale_cells2')
+        self.assertEqual (alg.getFullName(), 'CreateCaloCells/ecale_cells2')
         self.assertEqual (alg.hits, 'ecale')
         self.assertEqual (alg.cells, 'ECalEndcapTurbinePositioned2')
         self.assertEqual (alg.links, 'ECalEndcapTurbinePositioned2SimCaloHitLinks')
@@ -333,7 +333,7 @@ class TestCreateCaloCellsConfig (unittest.TestCase):
         self.assertEqual (len(ca.svcs()), 2)
         self.assertEqual (len(ca.algs()), 1)
         alg = ca.algs()[0]
-        self.assertEqual (alg.getFullName(), 'CreatePositionedCaloCells/CreatePositionedHCalBarrelCells')
+        self.assertEqual (alg.getFullName(), 'CreateCaloCells/CreatePositionedHCalBarrelCells')
         self.assertEqual (alg.hits, 'HCalBarrelReadout')
         self.assertEqual (alg.cells, 'HCalBarrelReadoutPositioned')
         self.assertEqual (alg.links, 'HCalBarrelReadoutPositionedSimCaloHitLinks')
@@ -354,7 +354,7 @@ class TestCreateCaloCellsConfig (unittest.TestCase):
         self.assertEqual (len(ca.svcs()), 2)
         self.assertEqual (len(ca.algs()), 1)
         alg = ca.algs()[0]
-        self.assertEqual (alg.getFullName(), 'CreatePositionedCaloCells/hcalb_cells2')
+        self.assertEqual (alg.getFullName(), 'CreateCaloCells/hcalb_cells2')
         self.assertEqual (alg.hits, 'hcalb')
         self.assertEqual (alg.cells, 'hcalbPositioned2')
         self.assertEqual (alg.links, 'hcalbPositioned2SimCaloHitLinks')
@@ -377,7 +377,7 @@ class TestCreateCaloCellsConfig (unittest.TestCase):
         self.assertEqual (len(ca.svcs()), 2)
         self.assertEqual (len(ca.algs()), 1)
         alg = ca.algs()[0]
-        self.assertEqual (alg.getFullName(), 'CreatePositionedCaloCells/CreatePositionedHCalEndcapCells')
+        self.assertEqual (alg.getFullName(), 'CreateCaloCells/CreatePositionedHCalEndcapCells')
         self.assertEqual (alg.hits, 'HCalEndcapReadout')
         self.assertEqual (alg.cells, 'HCalEndcapReadoutPositioned')
         self.assertEqual (alg.links, 'HCalEndcapReadoutPositionedSimCaloHitLinks')
@@ -398,7 +398,7 @@ class TestCreateCaloCellsConfig (unittest.TestCase):
         self.assertEqual (len(ca.svcs()), 2)
         self.assertEqual (len(ca.algs()), 1)
         alg = ca.algs()[0]
-        self.assertEqual (alg.getFullName(), 'CreatePositionedCaloCells/hcale_cells2')
+        self.assertEqual (alg.getFullName(), 'CreateCaloCells/hcale_cells2')
         self.assertEqual (alg.hits, 'hcale')
         self.assertEqual (alg.cells, 'hcalePositioned2')
         self.assertEqual (alg.links, 'hcalePositioned2SimCaloHitLinks')
