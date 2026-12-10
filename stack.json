@@ -1,16 +1,15 @@
 {
   "version": 5,
-  "prev": "0df1052d51189f687b908e2289752f2f71f76a4a",
-  "head": "fe407eafcfc2ee3e72437bfa7373884551d3917f",
-  "applied": [
+  "prev": "23776cf43659872ffbe683d4a83a02cec421dd89",
+  "head": "9248602a1b43c56ec8041d0648d51788ec305c7b",
+  "applied": [],
+  "unapplied": [
     "gitignore",
     "resegment",
     "cell-creation",
     "cluster-creation",
     "outputsel-wip",
-    "createCells"
-  ],
-  "unapplied": [
+    "createCells",
     "ci"
   ],
   "hidden": [
