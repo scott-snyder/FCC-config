@@ -1,10 +1,11 @@
 {
   "version": 5,
-  "prev": "2bb08c3d111fc964419f011cb342cca50812a211",
-  "head": "b4fea620a9fb86f45bde371c90e2248c7a466119",
-  "applied": [],
+  "prev": "46723ca09d50de0cf27f6d70f94bee21822dc2b4",
+  "head": "4492607af2951b2f640f86915c83f068dbfc29b9",
+  "applied": [
+    "gitignore"
+  ],
   "unapplied": [
-    "gitignore",
     "resegment",
     "cell-creation",
     "cluster-creation",
@@ -19,7 +20,7 @@
   ],
   "patches": {
     "gitignore": {
-      "oid": "ad7820eaa680a094f10ac85ee25641176e562fb8"
+      "oid": "4492607af2951b2f640f86915c83f068dbfc29b9"
     },
     "resegment": {
       "oid": "e87014c4aa258bc0632c0edd9f5295d967d986c7"
