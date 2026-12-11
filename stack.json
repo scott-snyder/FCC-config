@@ -1,12 +1,11 @@
 {
   "version": 5,
-  "prev": "7c9e151cf66058488ef5d51cc34392e7e8edaebb",
-  "head": "7d93bbbf08a384f3f7cbfe9ee002e8f079e287fe",
+  "prev": "744c44642dbaa54ab6c5398ba5f547a869b9eaea",
+  "head": "4572065a0a73da69451fb468f61c1f4baee288ae",
   "applied": [
     "gitignore",
     "resegment",
-    "cell-creation",
-    "refresh-temp"
+    "cell-creation"
   ],
   "unapplied": [
     "cluster-creation",
@@ -27,10 +26,7 @@
       "oid": "0525127f9a5a93ce915fade2c6c555752c1a4347"
     },
     "cell-creation": {
-      "oid": "40af6cdd4749e0bd57408d10eefacf5f9e0b3a8a"
-    },
-    "refresh-temp": {
-      "oid": "7d93bbbf08a384f3f7cbfe9ee002e8f079e287fe"
+      "oid": "4572065a0a73da69451fb468f61c1f4baee288ae"
     },
     "cluster-creation": {
       "oid": "1b7a25020617e111a12aa645a897be308ee9d5b8"
