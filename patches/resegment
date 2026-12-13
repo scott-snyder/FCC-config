@@ -1,6 +1,6 @@
-Bottom: 8cb72e1f7745d1338af07ceaad04d4399e9a659c
-Top:    1f84e1f2cf0aa08936a1ebb745c4744058478f0a
+Bottom: 51cc0b7900a2a23e5ef038f641b00d07539a1bd1
+Top:    7f9d0dca678171d817ce42f32a0104fe1f4b399f
 Author: scott snyder <snyder@bnl.gov>
-Date:   2026-11-17 13:47:15 -0500
+Date:   2026-06-28 15:25:20 -0400
 
 Add --resegmentECalBarrel option to ALLEGRO configurations.
