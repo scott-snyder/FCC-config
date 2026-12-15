@@ -1,14 +1,15 @@
 {
   "version": 5,
-  "prev": "824ff27358715a29f478a9218c2e60ac64ea304a",
-  "head": "f59c04b48e68d0e7ebe2a63fe1b7b4ef079029c6",
+  "prev": "8a7f2bb17812492746149a6f554314190f8edf33",
+  "head": "3591b08e78e325c51844e5cdae034bc19f5cccc7",
   "applied": [
     "gitignore",
     "resegment",
     "cell-creation",
     "cluster-creation",
     "outputsel-wip",
-    "createCells"
+    "createCells",
+    "allegroTest"
   ],
   "unapplied": [],
   "hidden": [
@@ -32,6 +33,9 @@
     },
     "createCells": {
       "oid": "f59c04b48e68d0e7ebe2a63fe1b7b4ef079029c6"
+    },
+    "allegroTest": {
+      "oid": "3591b08e78e325c51844e5cdae034bc19f5cccc7"
     },
     "ci": {
       "oid": "64746bd5afc52a5f4474857635f4cd990421895c"

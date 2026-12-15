@@ -1,0 +1,8 @@
+Bottom: 998310d3828ef7564a9db84d923f711d083651e5
+Top:    998310d3828ef7564a9db84d923f711d083651e5
+Author: sss <sss@karma>
+Date:   2026-12-14 19:31:15 -0500
+
+Serialize the two ALLEGRO tests.
+
+Otherwise, one may see partially-downloaded data files.
