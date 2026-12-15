@@ -1,7 +1,7 @@
 {
   "version": 5,
-  "prev": "0f6e4a992469ad18684f8dd97618e1f5d3b418e1",
-  "head": "e1988b4c7a27fcfa761bd8f68f1bc296792dfdee",
+  "prev": "d0648af699f6325a66c8b2b7a33c3b313fe22b16",
+  "head": "35665617fd0da5d744139e3d888667935b336797",
   "applied": [
     "gitignore",
     "resegment",
@@ -9,8 +9,7 @@
     "cluster-creation",
     "outputsel-wip",
     "createCells",
-    "allegroTest",
-    "refresh-temp"
+    "allegroTest"
   ],
   "unapplied": [],
   "hidden": [
@@ -36,10 +35,7 @@
       "oid": "f59c04b48e68d0e7ebe2a63fe1b7b4ef079029c6"
     },
     "allegroTest": {
-      "oid": "3591b08e78e325c51844e5cdae034bc19f5cccc7"
-    },
-    "refresh-temp": {
-      "oid": "e1988b4c7a27fcfa761bd8f68f1bc296792dfdee"
+      "oid": "35665617fd0da5d744139e3d888667935b336797"
     },
     "ci": {
       "oid": "64746bd5afc52a5f4474857635f4cd990421895c"
