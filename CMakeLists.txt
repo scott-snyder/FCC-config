@@ -18,6 +18,10 @@ set_tests_properties(ALLEGRO_o1_v03 PROPERTIES TIMEOUT 1800) # 30 minutes
 # run alone to avoid OOM from parallel stacking
 set_tests_properties(IDEA_o2_v01 PROPERTIES RUN_SERIAL TRUE TIMEOUT 1800)
 
+# Don't run these at the same time, or one may see partially-downloaded
+# data files.
+set_tests_properties(ALLEGRO_o2_v01 PROPERTIES DEPENDS ALLEGRO_o1_v03)
+
 add_test(NAME ComponentAccumulator_test COMMAND ${CMAKE_CURRENT_SOURCE_DIR}/python/test/ComponentAccumulator_test.py)
 set_tests_properties(ComponentAccumulator_test PROPERTIES FAIL_REGULAR_EXPRESSION failure)
 add_test(NAME DetIDs_test COMMAND ${CMAKE_CURRENT_SOURCE_DIR}/python/test/DetIDs_test.py)
